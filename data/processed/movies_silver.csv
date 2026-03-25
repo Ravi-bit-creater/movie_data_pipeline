@@ -1,0 +1,16 @@
+movie_id,title,genre,release_year,rating,duration_minutes,language,budget_million,revenue_million
+1,Avengers,Action,2012,8.1,143,English,220.0,1518.0
+2,Titanic,Drama,1997,7.8,195,English,200.0,2187.0
+3,Inception,Sci-Fi,2010,8.8,148,English,160.0,836.0
+4,Interstellar,Sci-Fi,2014,8.6,169,English,165.0,701.0
+5,Baahubali,Action,2015,8.0,159,Telugu,40.0,650.0
+6,Dangal,Sports,2016,8.3,161,Hindi,10.0,311.0
+7,3 Idiots,Comedy,2009,8.4,170,Hindi,5.0,400.0
+8,The Dark Knight,Action,2008,9.0,152,English,185.0,1006.0
+9,Avatar,Sci-Fi,2009,7.9,162,English,237.0,2923.0
+10,Jailer,Action,2023,7.2,168,Tamil,25.0,605.0
+11,Leo,Action,2023,7.5,164,Tamil,30.0,620.0
+12,RRR,Action,2022,7.8,182,Telugu,72.0,160.0
+13,KGF Chapter 2,Action,2022,8.3,168,Kannada,13.0,150.0
+14,Master,Action,2021,7.4,179,Tamil,18.0,300.0
+15,Drishyam 2,Thriller,2022,8.2,140,Malayalam,6.0,90.0
